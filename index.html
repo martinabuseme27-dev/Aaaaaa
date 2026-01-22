@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>CLAPÉ · Catálogo</title>
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f5f4ef;
+            color: #2e2e2e;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 42px;
+            color: #6b7465;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 14px;
+            letter-spacing: 1px;
+            color: #6f6f6f;
+        }
+
+        section {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .categoria {
+            margin-bottom: 60px;
+        }
+
+        .categoria h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 28px;
+            color: #6b7465;
+            border-bottom: 1px solid #c7c9c3;
+            padding-bottom: 8px;
+            margin-bottom: 30px;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+        }
+
+        .producto {
+            text-align: center;
+        }
+
+        .producto img {
+            width: 100%;
+            border-radius: 4px;
+            margin-bottom: 15px;
+        }
+
+        .producto h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 20px;
+            margin: 5px 0;
+            color: #3f3f3f;
+        }
+
+        .producto p {
+            font-size: 13px;
+            color: #6f6f6f;
+            margin: 5px 0;
+        }
+
+        .precio {
+            font-size: 14px;
+            color: #6b7465;
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            font-size: 12px;
+            color: #8a8a8a;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CLAPÉ</h1>
+    <p>Productos artesanales · selección cuidada</p>
+</header>
+
+<section>
+
+    <!-- VINOS -->
+    <div class="categoria">
+        <h2>Vinos</h2>
+        <div class="productos">
+            <div class="producto">
+                <img src="vino1.jpg" alt="Vino">
+                <h3>Vino Tinto</h3>
+                <p>Cosecha seleccionada · 750 ml</p>
+                <div class="precio">$0000</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ALFAJORES ENTRE DOS -->
+    <div class="categoria">
+        <h2>Alfajores entre dos</h2>
+        <div class="productos">
+            <div class="producto">
+                <img src="alfajor1.jpg" alt="Alfajor">
+                <h3>Alfajor artesanal</h3>
+                <p>Relleno suave · cobertura clásica</p>
+                <div class="precio">$0000</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ACEITES DE OLIVA (ACEITES DE UNA) -->
+    <div class="categoria">
+        <h2>Aceites de oliva · aceites de una</h2>
+        <div class="productos">
+            <div class="producto">
+                <img src="aceite.jpg" alt="Aceite de oliva">
+                <h3>Oliva extra virgen</h3>
+                <p>Prensado en frío · 500 ml</p>
+                <div class="precio">$0000</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONSERVAS -->
+    <div class="categoria">
+        <h2>Conservas</h2>
+        <div class="productos">
+            <div class="producto">
+                <img src="conserva.jpg" alt="Conserva">
+                <h3>Conserva artesanal</h3>
+                <p>Elaboración cuidada</p>
+                <div class="precio">$0000</div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<footer>
+    © CLAPÉ · Producción artesanal
+</footer>
+
+</body>
+</html>
